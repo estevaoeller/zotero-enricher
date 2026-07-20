@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zotero-enricher"
+version = "0.1.1"
+description = "Auditoria e enriquecimento rastreável de coleções do Zotero"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Estêvão Passos Eller"}]
+dependencies = []
+
+[project.scripts]
+zotero-enricher = "zotero_enricher.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,45 @@
+[
+  {
+    "key": "ABCD2345",
+    "version": 10,
+    "data": {
+      "key": "ABCD2345",
+      "version": 10,
+      "itemType": "journalArticle",
+      "title": "Avaliação de concessões de saneamento",
+      "creators": [{"creatorType": "author", "firstName": "Ana", "lastName": "Silva"}],
+      "date": "2024",
+      "abstractNote": "Resumo do artigo.",
+      "url": "https://example.org/article",
+      "DOI": "10.1234/example",
+      "ISSN": "1234-5678",
+      "language": "pt-BR",
+      "publicationTitle": "Revista Exemplo",
+      "tags": [{"tag": "saneamento"}],
+      "collections": ["SAMPLE001"],
+      "dateAdded": "2026-07-18T10:00:00Z",
+      "dateModified": "2026-07-18T10:00:00Z"
+    }
+  },
+  {
+    "key": "EFGH5678",
+    "version": 2,
+    "data": {
+      "key": "EFGH5678",
+      "version": 2,
+      "itemType": "report",
+      "title": "PRODUTO_3_VFINAL.pdf",
+      "creators": [],
+      "date": "",
+      "abstractNote": "",
+      "url": "",
+      "institution": "",
+      "reportNumber": "",
+      "language": "",
+      "tags": [],
+      "collections": ["SAMPLE001"],
+      "dateAdded": "2026-07-18T10:00:00Z",
+      "dateModified": "2026-07-18T10:00:00Z"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+run_id: RUN-20260718-001
+date: 2026-07-18
+status: completed
+agent: ChatGPT
+model: GPT-5.6 Thinking
+objective: "Inicializar o projeto Zotero Enricher conforme o sistema de memória compartilhada do usuário."
+inputs:
+  - "Requisitos discutidos na conversa"
+outputs:
+  - "Estrutura inicial do projeto"
+decisions:
+  - "Script determinístico como núcleo"
+  - "Agentes como orquestradores e pesquisadores"
+  - "Alterações somente após dry-run e aprovação"
+pending:
+  - "Selecionar coleção piloto"
+  - "Escolher mecanismo de integração com Zotero"

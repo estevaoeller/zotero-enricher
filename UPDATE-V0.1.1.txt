@@ -1,0 +1,12 @@
+Zotero Enricher v0.1.1 patch
+
+1. Extract this ZIP directly over the existing zotero-enricher project directory.
+2. Confirm replacement of existing files.
+3. Run in PowerShell:
+
+   .\.venv\Scripts\python.exe -m pip install -e .
+   .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+   .\.venv\Scripts\zotero-enricher.exe --project-root . status
+   .\.venv\Scripts\zotero-enricher.exe --project-root . collections
+
+The patch does not remove or modify .venv, outputs, journal entries, or Zotero data.

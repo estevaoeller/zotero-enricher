@@ -1,0 +1,13 @@
+[zotero]
+base_url = "http://localhost:23119/api"
+user_id = "0"
+timeout_seconds = 15
+
+[audit]
+include_subcollections = false
+inspect_attachments = true
+
+[write]
+enabled = false
+# A escrita futura usará a Web API e variáveis de ambiente para os segredos.
+# Nunca coloque a chave da API neste arquivo versionado.
